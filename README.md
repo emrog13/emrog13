@@ -1,2 +1,3 @@
-# emrog13.github.io
-Hi! I'm Emily Roggenkamp
+# Hi, I'm Emily Roggenkamp!
+
+I am a postdoctoral fellow with expertise in phytopathogenic fungi and analyzing various Next Generation Sequencing datasets. Currently, my project focuses on using shotgun metagenomics to understand the taxa and functions selected within the soybean spermosphere.
